@@ -1,0 +1,1 @@
+Every variable is data2 because the refactor had one job: rename 1 variable. I renamed 4,318. The diff is 8,636 lines and the reviewer approved it in 41 seconds without reading it.
